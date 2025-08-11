@@ -1,0 +1,31 @@
+{
+  "enemies": {
+    "basic_walker": {
+      "name": "Basic Walker",
+      "health": 50,
+      "speed": 1,
+      "moveTime": 5000,
+      "attackDamage": 50,
+      "attackRate": 1000,
+      "type": "walker",
+      "description": "A standard, slow-moving attacker. It will stop to eat any defender in its path.",
+      "sprite": "basic_walker",
+      "width": 64,
+      "height": 64,
+      "reward": 25
+    }
+  },
+  "waves": {
+    "wave1": {
+      "enemies": [
+        {
+          "type": "basic_walker",
+          "quantity": 5,
+          "spawnInterval": 10000,
+          "startDelay": 20000,
+          "lanes": "random"
+        }
+      ]
+    }
+  }
+}
